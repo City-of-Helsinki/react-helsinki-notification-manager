@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.3](https://github.com/City-of-Helsinki/react-helsinki-notification-manager/compare/react-helsinki-notification-manager-v0.3.2...react-helsinki-notification-manager-v0.3.3) (2026-12-12)
+
+
+### Dependencies
+
+* Bump cross-spawn from 7.0.6 to 7.1.2 ([368904c](https://github.com/City-of-Helsinki/react-helsinki-notification-manager/commit/368904c6b3d4db9cc59c707afc61ad3999dae8d4))
+
 ## [0.3.2](https://github.com/City-of-Helsinki/react-helsinki-notification-manager/compare/react-helsinki-notification-manager-v0.3.1...react-helsinki-notification-manager-v0.3.2) (2026-11-26)
 
 
